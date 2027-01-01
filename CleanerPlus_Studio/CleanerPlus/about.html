@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- 00. Page metadata and external stylesheets -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="How Cleaner+ plans a visit around the way you use your space.">
+    <title>About us | Cleaner+</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="cleaner-plus">
+    <!-- Accessibility link lets keyboard users skip the navigation -->
+    <a class="ym-skip-link" href="#mainContent">Skip to content</a>
+    <div id="top"></div>
+    <!-- 01. Header and main navigation -->
+    <header class="ym-header">
+        <nav class="navbar navbar-expand-lg ym-navbar" aria-label="Main navigation">
+            <div class="container">
+                <!-- 01.1 Cleaner+ wordmark, links back to Home -->
+                <a class="navbar-brand ym-brand" href="index.html"><span class="ym-spark" aria-hidden="true">✦</span>Cleaner<span>+</span></a>
+
+                <!-- 01.2 Bootstrap mobile menu button -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#mainNavigation" aria-controls="mainNavigation"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- 01.3 Navigation links and services dropdown -->
+                <div class="collapse navbar-collapse" id="mainNavigation">
+                    <ul class="navbar-nav mx-lg-auto gap-lg-2">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="about.html" aria-current="page">About us</a></li>
+                        <li class="nav-item dropdown">
+                            <button class="nav-link dropdown-toggle" type="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Services</button>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="services.html">All services</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="residential.html">Residential cleaning</a></li>
+                                <li><a class="dropdown-item" href="office.html">Office cleaning</a></li>
+                                <li><a class="dropdown-item" href="windows.html">Window cleaning</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                        <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+                    <!-- 01.4 Opens the Bootstrap booking modal -->
+                    <button class="btn ym-primary mt-3 mt-lg-0" type="button"
+                        data-bs-toggle="modal" data-bs-target="#bookingModal">Book a cleaning</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main content changes on each separate HTML page -->
+    <main id="mainContent">
+        <!-- 02. Page introduction -->
+        <section class="ym-section ym-intro">
+            <div class="container">
+                <p class="ym-eyebrow">About Cleaner+</p>
+                <h1>It starts with listening.</h1>
+                <p class="ym-lead">A well-used kitchen, a shared desk and a quiet bedroom each need a different kind of care.</p>
+            </div>
+        </section>
+        <!-- 03. Company approach -->
+        <section class="ym-section ym-soft">
+            <div class="container">
+                <div class="row g-4 g-lg-5 align-items-center">
+                    <div class="col-lg-6">
+                        <img class="ym-picture" src="images/team.jpg" alt="Two cleaners working together in a kitchen" loading="lazy">
+                    </div>
+                    <div class="col-lg-6">
+                        <p class="ym-eyebrow">Our approach</p>
+                        <h2>Your space, your habits</h2>
+                        <div class="ym-note">
+                            <h3>The first conversation</h3>
+                            <p>What would you most like to come home to? For one person it’s fresh sheets. For someone else it’s a clear kitchen counter and a sink without water spots.</p>
+                        </div>
+                        <div class="ym-note">
+                            <h3>A checklist you can change</h3>
+                            <p>We turn those answers into a short list for each room. Keep the essentials from visit to visit and change the rest as the seasons or your routine shift.</p>
+                        </div>
+                        <div class="ym-note">
+                            <h3>Room for feedback</h3>
+                            <p>A quick walkthrough gives you a chance to point out a missed corner or explain how you like things put back.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- 04. Company values in accessible tabs -->
+        <section class="ym-section">
+            <div class="container">
+                <h2>What we pay attention to</h2>
+                <!-- 04.1 Tab navigation -->
+                <ul class="nav nav-tabs mt-4" id="valueTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="missionTab" data-bs-toggle="tab" data-bs-target="#missionPanel" type="button" role="tab" aria-controls="missionPanel" aria-selected="true">Our mission</button> </li>
+                    <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="qualityTab" data-bs-toggle="tab" data-bs-target="#qualityPanel" type="button" role="tab" aria-controls="qualityPanel" aria-selected="false">Quality</button> </li>
+                    <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="careTab" data-bs-toggle="tab" data-bs-target="#carePanel" type="button" role="tab" aria-controls="carePanel" aria-selected="false">Care</button> </li>
+                </ul>
+                <!-- 04.2 Tab content panels -->
+                <div class="tab-content ym-tab-content">
+                    <div class="tab-pane fade show active" id="missionPanel" role="tabpanel" aria-labelledby="missionTab">
+                        <h3>Make cleaning easier.</h3>
+                        <p class="mb-0">A clean kitchen at the end of a long day can make dinner easier. We start with the small changes that will make the biggest difference to your routine.</p>
+                    </div>
+                    <div class="tab-pane fade" id="qualityPanel" role="tabpanel" aria-labelledby="qualityTab">
+                        <h3>Pay attention to the details.</h3>
+                        <p class="mb-0">Before leaving, check the places that are easy to overlook. Look along the edges of the floor, behind the taps and across the glass in daylight.</p>
+                    </div>
+                    <div class="tab-pane fade" id="carePanel" role="tabpanel" aria-labelledby="careTab">
+                        <h3>Respect each space.</h3>
+                        <p class="mb-0">Ask before moving a keepsake, follow the care label on a textile and leave a closed door closed unless you have agreed otherwise.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="ym-section ym-soft">
+            <div class="container">
+                <div class="ym-section-heading">
+                    <h2>Plan your first visit</h2>
+                    <a class="ym-text-link" href="services.html">Compare services</a>
+                </div>
+                <div class="accordion accordion-flush" id="questions">
+                    <!-- Question 1 uses Bootstrap collapse. -->
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#answer0" aria-expanded="false" aria-controls="answer0">Do I need to be home?</button></h3>
+                        <div class="accordion-collapse collapse" id="answer0" data-bs-parent="#questions">
+                            <div class="accordion-body">You can be there for the first walkthrough or arrange access in advance. Keep keys, entry codes and security details out of online forms.
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Question 2 uses Bootstrap collapse. -->
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#answer1" aria-expanded="false" aria-controls="answer1">What should I do before a visit?</button></h3>
+                        <div class="accordion-collapse collapse" id="answer1" data-bs-parent="#questions">
+                            <div class="accordion-body">Clear papers and personal items from the surfaces you want cleaned. Leave out fresh linen if you want the beds changed. There’s no need to tidy the whole house.
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Question 3 uses Bootstrap collapse. -->
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#answer2" aria-expanded="false" aria-controls="answer2">Can I request fragrance-free products?</button></h3>
+                        <div class="accordion-collapse collapse" id="answer2" data-bs-parent="#questions">
+                            <div class="accordion-body">Mention any sensitivities before the visit so the team can check product options with you. For delicate stone or wood, share the manufacturer’s care instructions.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- 05. Next step -->
+        <section class="ym-section ym-cta">
+            <div class="container">
+                <div class="ym-end">
+                    <h2>Ready to plan a visit?</h2>
+                    <button type="button" class="btn ym-light-button" data-bs-toggle="modal" data-bs-target="#bookingModal">Book a cleaning</button>
+                    <a class="ym-text-link" href="contact.html">Ask a question</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 06. Footer with useful links -->
+    <footer class="ym-footer">
+        <div class="container">
+            <div class="row g-4">
+                <!-- 06.1 Company introduction -->
+                <div class="col-md-5">
+                    <a class="ym-brand ym-footer-brand" href="index.html"><span class="ym-spark" aria-hidden="true">✦</span>Cleaner<span>+</span></a>
+                    <p class="ym-footer-copy">Residential, office and window cleaning, planned around your day.</p>
+                </div>
+                <!-- 06.2 Service links -->
+                <div class="col-6 col-md-3">
+                    <h2 class="ym-footer-title">Services</h2>
+                    <ul class="list-unstyled ym-footer-links">
+                        <li><a href="residential.html">Residential</a></li>
+                        <li><a href="office.html">Office</a></li>
+                        <li><a href="windows.html">Windows</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                    </ul>
+                </div>
+                <!-- 06.3 Company and support links -->
+                <div class="col-6 col-md-4">
+                    <h2 class="ym-footer-title">Cleaner+</h2>
+                    <ul class="list-unstyled ym-footer-links">
+                        <li><a href="about.html">About us</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="faq.html">Frequently asked questions</a></li>
+                        <li><a href="contact.html">Contact us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="ym-footer-bottom">
+                <p class="mb-0">© <span id="footerYear">2027</span> Cleaner+. University demonstration project.</p>
+                <a href="#top" class="ym-top-link">Back to top</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 07. Shared Bootstrap booking modal -->
+    <div class="modal fade" id="bookingModal" tabindex="-1" aria-labelledby="bookingTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <!-- 07.1 Modal header and close button -->
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="bookingTitle">Book a cleaning</h2>
+                    <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="ym-muted">Use sample details to preview a visit. This demo sends and saves nothing.</p>
+
+                    <!-- 07.2 Required form inputs with accessible labels -->
+                    <form id="bookingForm" class="ym-demo-form">
+                        <div class="mb-3">
+                            <label class="form-label" for="bookingName">Name</label>
+                            <input class="form-control" id="bookingName" name="name" autocomplete="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label" for="bookingEmail">Email</label>
+                            <input class="form-control" type="email" id="bookingEmail" name="email" autocomplete="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label" for="bookingService">Service</label>
+                            <select class="form-select" id="bookingService" name="service" required>
+                                <option value="">Choose a service</option>
+                                <option value="Residential cleaning">Residential cleaning</option>
+                                <option value="Office cleaning">Office cleaning</option>
+                                <option value="Window cleaning">Window cleaning</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label" for="bookingDate">Preferred date</label>
+                            <input class="form-control" type="date" id="bookingDate" name="date" required>
+                        </div>
+                        <button class="btn ym-primary w-100" type="submit">Preview booking</button>
+
+                        <!-- 07.3 JavaScript shows a confirmation after validation -->
+                        <div class="alert alert-success mt-3 d-none" role="status"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 08. Floating back-to-top button, shown by JavaScript -->
+    <button class="btn ym-back-top d-none" id="backToTop" type="button" aria-label="Back to top">Top</button>
+
+    <!-- 09. Bootstrap JavaScript and the custom script -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
