@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- 00. Page metadata and external stylesheets -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Try a cleaning enquiry for your home, office or windows.">
+    <title>Contact | Cleaner+</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="cleaner-plus">
+    <!-- Accessibility link lets keyboard users skip the navigation -->
+    <a class="ym-skip-link" href="#mainContent">Skip to content</a>
+    <div id="top"></div>
+    <!-- 01. Header and main navigation -->
+    <header class="ym-header">
+        <nav class="navbar navbar-expand-lg ym-navbar" aria-label="Main navigation">
+            <div class="container">
+                <!-- 01.1 Cleaner+ wordmark, links back to Home -->
+                <a class="navbar-brand ym-brand" href="index.html"><span class="ym-spark" aria-hidden="true">✦</span>Cleaner<span>+</span></a>
+
+                <!-- 01.2 Bootstrap mobile menu button -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#mainNavigation" aria-controls="mainNavigation"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- 01.3 Navigation links and services dropdown -->
+                <div class="collapse navbar-collapse" id="mainNavigation">
+                    <ul class="navbar-nav mx-lg-auto gap-lg-2">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About us</a></li>
+                        <li class="nav-item dropdown">
+                            <button class="nav-link dropdown-toggle" type="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Services</button>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="services.html">All services</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="residential.html">Residential cleaning</a></li>
+                                <li><a class="dropdown-item" href="office.html">Office cleaning</a></li>
+                                <li><a class="dropdown-item" href="windows.html">Window cleaning</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                        <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="contact.html" aria-current="page">Contact</a></li>
+                    </ul>
+                    <!-- 01.4 Opens the Bootstrap booking modal -->
+                    <button class="btn ym-primary mt-3 mt-lg-0" type="button"
+                        data-bs-toggle="modal" data-bs-target="#bookingModal">Book a cleaning</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main content changes on each separate HTML page -->
+    <main id="mainContent">
+        <!-- 02. Page introduction -->
+        <section class="ym-section ym-intro">
+            <div class="container">
+                <p class="ym-eyebrow">Contact</p>
+                <h1>Tell us about your space</h1>
+                <p class="ym-lead">Share the rooms you want cleaned, your preferred timing and the one task you’d most like help with.</p>
+            </div>
+        </section>
+        <!-- 03. Contact form -->
+        <section class="ym-section">
+            <div class="container">
+                <div class="row g-4 g-lg-5">
+                    <!-- 03.1 Contact guidance and demonstration notice -->
+                    <div class="col-lg-5">
+                        <h2>How can we help?</h2>
+                        <p>A short note is enough. For example, “I have a two-bedroom flat and would like a fortnightly clean. Could we focus on the kitchen and shower?”</p>
+                        <div class="alert alert-info" role="note"> Demo form. Use sample details only. Your message stays in this browser and is never submitted or saved.
+                        </div>
+                        <h3 class="mt-4">Planning a visit</h3>
+                        <ul class="ym-check-list">
+                            <li><a href="services.html">Explore cleaning services</a></li>
+                            <li><a href="pricing.html">Calculate a sample quote</a></li>
+                            <li><a href="faq.html">Read frequently asked questions</a></li>
+                        </ul>
+                    </div>
+                    <!-- 03.2 Contact form uses native HTML validation -->
+                    <div class="col-lg-7">
+                        <div class="ym-form-card">
+                            <form id="contactForm" class="ym-demo-form">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label class="form-label" for="contactName">Name</label>
+                                        <input class="form-control" id="contactName" name="name" autocomplete="name" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label" for="contactEmail">Email</label>
+                                        <input class="form-control" type="email" id="contactEmail" name="email" autocomplete="email" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <label class="form-label" for="contactService">Service</label>
+                                        <select class="form-select" id="contactService" name="service" required>
+                                            <option value="">Choose a topic</option>
+                                            <option>Residential cleaning</option>
+                                            <option>Office cleaning</option>
+                                            <option>Window cleaning</option>
+                                            <option>General question</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-12">
+                                        <label class="form-label" for="contactMessage">Message</label>
+                                        <textarea class="form-control" id="contactMessage" name="message" rows="5" required></textarea>
+                                    </div>
+                                    <div class="col-12">
+                                        <button class="btn ym-primary" type="submit">Preview message</button>
+                                    </div>
+                                </div>
+                                <!-- 03.3 Confirmation shown by JavaScript -->
+                                <div class="alert alert-success mt-3 d-none" role="status">
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- 04. Enquiry guidance -->
+        <section class="ym-section ym-soft">
+            <div class="container">
+                <div class="row g-4 g-lg-5 align-items-center">
+                    <div class="col-lg-6">
+                        <img class="ym-picture" src="images/lounge.jpg" alt="Afternoon sunlight across a sofa and two chairs" loading="lazy">
+                    </div>
+                    <div class="col-lg-6">
+                        <p class="ym-eyebrow">Useful details</p>
+                        <h2>What to include</h2>
+                        <div class="ym-note">
+                            <h3>For a home</h3>
+                            <p>The number of rooms, any pets and surfaces that need special care help define the visit.</p>
+                        </div>
+                        <div class="ym-note">
+                            <h3>For an office</h3>
+                            <p>Tell us the approximate floor area, number of shared spaces and the quietest time of day.</p>
+                        </div>
+                        <div class="ym-note">
+                            <h3>For windows</h3>
+                            <p>Give a rough count and mention large glass doors or unusual access. Keep keys and entry codes private.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 06. Footer with useful links -->
+    <footer class="ym-footer">
+        <div class="container">
+            <div class="row g-4">
+                <!-- 06.1 Company introduction -->
+                <div class="col-md-5">
+                    <a class="ym-brand ym-footer-brand" href="index.html"><span class="ym-spark" aria-hidden="true">✦</span>Cleaner<span>+</span></a>
+                    <p class="ym-footer-copy">Residential, office and window cleaning, planned around your day.</p>
+                </div>
+                <!-- 06.2 Service links -->
+                <div class="col-6 col-md-3">
+                    <h2 class="ym-footer-title">Services</h2>
+                    <ul class="list-unstyled ym-footer-links">
+                        <li><a href="residential.html">Residential</a></li>
+                        <li><a href="office.html">Office</a></li>
+                        <li><a href="windows.html">Windows</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                    </ul>
+                </div>
+                <!-- 06.3 Company and support links -->
+                <div class="col-6 col-md-4">
+                    <h2 class="ym-footer-title">Cleaner+</h2>
+                    <ul class="list-unstyled ym-footer-links">
+                        <li><a href="about.html">About us</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="faq.html">Frequently asked questions</a></li>
+                        <li><a href="contact.html">Contact us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="ym-footer-bottom">
+                <p class="mb-0">© <span id="footerYear">2027</span> Cleaner+. University demonstration project.</p>
+                <a href="#top" class="ym-top-link">Back to top</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 07. Shared Bootstrap booking modal -->
+    <div class="modal fade" id="bookingModal" tabindex="-1" aria-labelledby="bookingTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <!-- 07.1 Modal header and close button -->
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="bookingTitle">Book a cleaning</h2>
+                    <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="ym-muted">Use sample details to preview a visit. This demo sends and saves nothing.</p>
+
+                    <!-- 07.2 Required form inputs with accessible labels -->
+                    <form id="bookingForm" class="ym-demo-form">
+                        <div class="mb-3">
+                            <label class="form-label" for="bookingName">Name</label>
+                            <input class="form-control" id="bookingName" name="name" autocomplete="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label" for="bookingEmail">Email</label>
+                            <input class="form-control" type="email" id="bookingEmail" name="email" autocomplete="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label" for="bookingService">Service</label>
+                            <select class="form-select" id="bookingService" name="service" required>
+                                <option value="">Choose a service</option>
+                                <option value="Residential cleaning">Residential cleaning</option>
+                                <option value="Office cleaning">Office cleaning</option>
+                                <option value="Window cleaning">Window cleaning</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label" for="bookingDate">Preferred date</label>
+                            <input class="form-control" type="date" id="bookingDate" name="date" required>
+                        </div>
+                        <button class="btn ym-primary w-100" type="submit">Preview booking</button>
+
+                        <!-- 07.3 JavaScript shows a confirmation after validation -->
+                        <div class="alert alert-success mt-3 d-none" role="status"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 08. Floating back-to-top button, shown by JavaScript -->
+    <button class="btn ym-back-top d-none" id="backToTop" type="button" aria-label="Back to top">Top</button>
+
+    <!-- 09. Bootstrap JavaScript and the custom script -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
